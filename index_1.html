@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Abinet Zekarias | Computer Science Expert & Developer</title>
+<meta name="claude:search" content="Personal portfolio of Abinet Zekarias, a computer science expert and developer from Shashemene, Ethiopia. Visitors read his story, browse project cards, see his skills and find contact details. Dark code-editor style with a loading screen, similar to a developer portfolio.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#050b1a;--surface:#0c1630;--ink:#e8eefc;--mute:#8fa3c8;--accent:#f2c14e;--line:#1c2b52;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media not all{:root{--bg:#f5f7f2;--surface:#e8eee6;--ink:#122220;--mute:#4d625d;--accent:#9a6b00;--line:#c5d1c8}}
+:root[data-theme="dark"]{--bg:#050b1a;--surface:#0c1630;--ink:#e8eefc;--mute:#8fa3c8;--accent:#f2c14e;--line:#1c2b52}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Georgia,"Times New Roman",serif}
+h1,h2,h3,nav,button,.mono{font-family:"Trebuchet MS",system-ui,sans-serif}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+#pre{position:fixed;inset:0;z-index:50;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;text-align:center;padding:20px;transition:opacity .5s}
+#pre.off{opacity:0;pointer-events:none}
+#pre .n{font:700 64px/1 "Trebuchet MS",sans-serif;color:var(--accent)}
+#pre p{margin:0;color:var(--mute)}
+.btn{display:inline-block;padding:12px 22px;border:2px solid var(--accent);background:var(--accent);color:#050b1a;font-weight:700;text-decoration:none;border-radius:4px;cursor:pointer;font-size:16px}
+.btn.ghost{background:none;color:var(--ink);border-color:var(--line)}
+.skip{background:none;border:0;color:var(--mute);cursor:pointer;text-decoration:underline;font-size:14px}
+header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+nav{max-width:1000px;margin:auto;display:flex;gap:18px;align-items:center;padding:14px 20px;overflow-x:auto;white-space:nowrap}
+nav b{margin-right:auto;color:var(--accent)}
+nav a{text-decoration:none;color:var(--mute);font-size:15px}
+nav a:hover{color:var(--ink)}
+section{max-width:1000px;margin:auto;padding:80px 20px}
+h1{font-size:clamp(40px,8vw,84px);line-height:1.02;margin:0 0 20px;letter-spacing:-1px}
+h2{font-size:clamp(28px,4vw,40px);margin:0 0 28px}
+.lead{max-width:60ch;color:var(--mute);font-size:19px}
+.row{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.code{margin-top:44px;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:18px 20px;font:15px/1.7 ui-monospace,Menlo,Consolas,monospace;overflow-x:auto}
+.code i{color:var(--accent);font-style:normal}
+.stats{display:flex;gap:40px;flex-wrap:wrap;margin-top:30px}
+.stats div{border-left:3px solid var(--accent);padding-left:14px}
+.stats b{display:block;font:700 30px "Trebuchet MS",sans-serif}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.card{background:var(--surface);border:1px solid var(--line);padding:22px;border-radius:6px}
+.card h3{margin:0 0 8px}
+.card p{margin:0;color:var(--mute);font-size:16px}
+.tags{display:flex;flex-wrap:wrap;gap:10px}
+.tags span{border:1px solid var(--line);padding:6px 14px;border-radius:99px;font-family:"Trebuchet MS",sans-serif;font-size:15px}
+.contact a{display:block;font-size:22px;padding:8px 0;border-bottom:1px solid var(--line);text-decoration:none;max-width:520px}
+.greet{font:700 22px "Trebuchet MS",sans-serif;color:var(--accent);margin:0 0 12px}
+.marq{overflow:hidden;border-block:1px solid var(--line);background:var(--surface);white-space:nowrap;padding:14px 0}
+.marq div{display:inline-block;padding-left:100%;animation:mq 22s linear infinite;font:700 22px "Trebuchet MS",sans-serif}
+@keyframes mq{to{transform:translateX(-100%)}}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:40px}
+.facts div{border-top:2px solid var(--accent);padding-top:10px;color:var(--mute);font-size:16px}
+.facts b{display:block;color:var(--ink);font-family:"Trebuchet MS",sans-serif}
+@media (prefers-reduced-motion:reduce){.marq div{animation:none;padding-left:20px}}
+footer{text-align:center;color:var(--mute);padding:30px 20px 50px;border-top:1px solid var(--line);font-size:14px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}#pre{transition:none}}
+</style>
+</head>
+<body>
+<div id="pre">
+  <div class="n" id="pct">0%</div>
+  <p>Building ideas into working software</p>
+  <button class="btn" id="enter">Enter the site</button>
+  <button class="skip" id="skip">Skip</button>
+</div>
+
+<header><nav>
+  <b>Abinet Zekarias</b>
+  <a href="#home">Home</a><a href="#story">Story</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+  <a class="btn" href="#contact" style="padding:6px 14px;font-size:14px">Hire me</a>
+</nav></header>
+
+<section id="home">
+  <h1>Abinet Zekarias</h1>
+  <p class="greet">ሰላም! ሀሳብዎን ወደ ሶፍትዌር እቀይራለሁ።</p>
+  <p class="lead">Computer science expert and developer from Shashemene, Ethiopia. I design and build web apps, tools and systems that solve real problems.</p>
+  <div class="row"><a class="btn" href="#projects">View my work</a><a class="btn ghost" href="#contact">Let’s talk</a></div>
+  <div class="code"><i>const</i> abinet = {<br>&nbsp;&nbsp;role: "Developer",<br>&nbsp;&nbsp;field: "Computer Science",<br>&nbsp;&nbsp;city: "Shashemene, Ethiopia",<br>&nbsp;&nbsp;available: <i>true</i><br>};</div>
+</section>
+
+<div class="marq" aria-hidden="true"><div>✦ Abinet Zekarias ✦ Computer Science ✦ Developer ✦ Shashemene ✦ Abinet Zekarias ✦ Computer Science ✦ Developer ✦ Shashemene</div></div>
+
+<section id="story">
+  <h2>My story</h2>
+  <p class="lead">I was born and raised in Shashemene. My interest in computers turned into a career in computer science and software development. I like turning an idea into something people can actually use, and I keep learning new tools to do it better.</p>
+  <div class="stats">
+    <div><b>Shashemene</b>Based in Ethiopia</div>
+    <div><b>Developer</b>Web and software</div>
+    <div><b>Always learning</b>New tools, new ideas</div>
+  </div>
+  <div class="facts">
+    <div><b>Based in · መኖሪያ</b>Shashemene, Ethiopia</div>
+    <div><b>Services · አገልግሎቶች</b>Web development · Software · Computer systems</div>
+    <div><b>Motto · መሪ ቃል</b>Turning ideas into working software</div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="grid">
+    <div class="card"><h3>Project one</h3><p>Add your first project here: what it does and which tools you used.</p></div>
+    <div class="card"><h3>Project two</h3><p>Add your second project here, with a link to the code or live demo.</p></div>
+    <div class="card"><h3>Project three</h3><p>Add your third project here. Three strong projects are enough.</p></div>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="tags"><span>Web development</span><span>Software engineering</span><span>Databases</span><span>Problem solving</span><span>Computer systems</span><span>Programming</span></div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Tell me your idea. I’ll help build it.</h2>
+  <a href="tel:+251985835999">Phone: 0985 835 999</a>
+  <a href="mailto:abinet8583@gmail.com">Email: abinet8583@gmail.com</a>
+  <a href="https://github.com/mr-abinet" target="_blank" rel="noopener">GitHub: mr-abinet</a>
+</section>
+
+<footer>© 2026 Abinet Zekarias · Shashemene, Ethiopia</footer>
+
+<script>
+(function(){
+  var pre=document.getElementById('pre'),pct=document.getElementById('pct'),n=0;
+  function close(){pre.classList.add('off')}
+  document.getElementById('enter').onclick=close;
+  document.getElementById('skip').onclick=close;
+  var t=setInterval(function(){n+=2;if(n>=100){n=100;clearInterval(t)}pct.textContent=n+'%'},30);
+})();
+</script>
+</body>
+</html>
